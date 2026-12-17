@@ -7,7 +7,7 @@ Soy egresado de Ingeniería de Software, con el bachiller en trámite. Construyo
 
 **Busco un puesto junior, trainee o prácticas profesionales en desarrollo frontend, en Perú o remoto.**
 
-[Escríbeme a juanpaetan52@gmail.com](mailto:juanpaetan52@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/juan-de-dios-alvarez-paetan-208230229) · [Escríbeme a juanpaetan52@gmail.com](mailto:juanpaetan52@gmail.com)
 
 ## Proyectos
 
